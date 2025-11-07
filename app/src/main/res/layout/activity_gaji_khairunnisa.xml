@@ -1,0 +1,180 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#D32F2F"
+            android:text="GAJI KARYAWAN"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- INPUT FORM -->
+        <EditText
+            android:id="@+id/et_nik_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nomor Induk Karyawan"
+            android:background="@android:color/white"
+            android:textColor="#000000"
+            android:elevation="2dp"
+            android:padding="10dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/et_nama_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama Karyawan"
+            android:background="@android:color/white"
+            android:textColor="#000000"
+            android:elevation="2dp"
+            android:padding="10dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/et_gaji_pokok_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Gaji Pokok"
+            android:inputType="numberDecimal"
+            android:background="@android:color/white"
+            android:textColor="#000000"
+            android:elevation="2dp"
+            android:padding="10dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/et_tunjangan_jabatan_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Tunjangan Jabatan"
+            android:inputType="numberDecimal"
+            android:background="@android:color/white"
+            android:textColor="#000000"
+            android:elevation="2dp"
+            android:padding="10dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/et_hari_kerja_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Jumlah Hari Kerja"
+            android:inputType="number"
+            android:background="@android:color/white"
+            android:textColor="#000000"
+            android:elevation="2dp"
+            android:padding="10dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- TOMBOL HITUNG -->
+        <Button
+            android:id="@+id/btn_hitung_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HITUNG"
+            android:backgroundTint="#D32F2F"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- HASIL PERHITUNGAN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tunjangan Makan"
+            android:textColor="#000000"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tv_makan_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F5F5F5"
+            android:padding="8dp"
+            android:text="Rp. 0"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tunjangan Transportasi"
+            android:textColor="#000000"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tv_transport_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F5F5F5"
+            android:padding="8dp"
+            android:text="Rp. 0"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gaji Kotor"
+            android:textColor="#000000"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tv_kotor_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F5F5F5"
+            android:padding="8dp"
+            android:text="Rp. 0"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gaji Bersih"
+            android:textColor="#000000"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tv_bersih_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#F5F5F5"
+            android:padding="8dp"
+            android:text="Rp. 0"
+            android:textColor="#2E7D32"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="20dp" />
+
+        <!-- TOMBOL KEMBALI -->
+        <Button
+            android:id="@+id/btn_kembali_khairunnisa"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KEMBALI"
+            android:backgroundTint="#B71C1C"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+</ScrollView>

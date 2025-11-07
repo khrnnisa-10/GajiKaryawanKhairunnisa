@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    tools:context=".TentangActivityKhairunnisa">
+
+    <!-- Judul Halaman -->
+    <TextView
+        android:id="@+id/tv_header_tentang_khairunnisa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="TENTANG APLIKASI"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Logo Universitas -->
+    <ImageView
+        android:id="@+id/img_logo_khairunnisa"
+        android:layout_width="356dp"
+        android:layout_height="198dp"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="Logo Universitas Hang Tuah Pekanbaru"
+        android:src="@drawable/universitas" />
+
+    <!-- Konten Tentang Aplikasi -->
+    <TextView
+        android:id="@+id/tv_konten_tentang_khairunnisa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:gravity="center_horizontal"
+        android:text="💼 Aplikasi Perhitungan Gaji Karyawan\n\n
+Aplikasi ini dirancang untuk membantu menghitung gaji karyawan secara cepat, akurat, dan efisien.\n\n
+Proyek ini dikembangkan sebagai bagian dari Ujian Tengah Semester (UTS)\nProgram Studi Sistem Informasi.\n\n
+👩‍💻 Nama: Khairunnisa (NIM: 23071023)\n✉️ Email: Khairunnisanisa2740@gmail.com\n\n
+🏛️ UNIVERSITAS HANG TUAH PEKANBARU\nJl. Mustafa Sari, Pekanbaru, Riau\n📞 Telp. (0761) 33815" />
+
+    <!-- Tombol Kembali -->
+    <Button
+        android:id="@+id/btn_kembali_tentang_khairunnisa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kembali"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="32dp" />
+
+</LinearLayout>
